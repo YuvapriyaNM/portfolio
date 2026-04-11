@@ -1,70 +1,259 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yuvapriya | Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yuvapriya • Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header>
-        <nav>
-            <h1>Yuvapriya</h1>
-            <ul>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+  <!-- Top bar (left name, right nav) -->
+  <header class="topbar">
+    <div class="brand">Yuvapriya</div>
+    <nav class="nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+    <a href="#leetcode">LeetCode</a>
+    <a href="#resume">Resume</a>
+     
+      <a href="#contact" class="cta-nav">Contact</a>
+      <!-- Resume opens in new tab -->
+      <a href="https://1drv.ms/b/c/cd46a975d61e1bfa/EeBAc4IiZU5Po7CGYZgBuEUBZeHCmfjWwCCFjOxJCSMb-w?e=F1PiI9" target="_blank" rel="noopener" class="resume-btn">Resume</a>
+    </nav>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h2>Hello, I'm <span>Yuvapriya</span> 👋</h2>
-            <p>Engineering Student | Java Developer | Web Enthusiast</p>
-            <a href="#projects" class="btn">View My Work</a>
+  <!-- Mobile menu -->
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#leetcode">LeetCode</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hero -->
+  <main class="hero" id="home" role="main">
+    <div class="hero-inner">
+      <p class="hello">Hi, I’m <span class="name-link">Yuvapriya N</span></p>
+      <h1 class="headline">A Learning Full Stack Developer &amp; Designer</h1>
+      <p class="sub">I craft beautiful, functional web experiences that solve real problems. Specializing in frontend development and creative problem solving.</p>
+
+      <div class="buttons">
+        <a class="btn primary" href="#projects">View My Work</a>
+        <a class="btn ghost" href="#contact">Get In Touch</a>
+      </div>
+
+      <div class="icons" aria-hidden="false">
+        <!-- GitHub -->
+        <a href="https://github.com/YuvapriyaNM" target="_blank" aria-label="GitHub" class="icon-link" rel="noopener">
+          <!-- SVG icon -->
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.16 6.84 9.49.5.09.66-.22.66-.48 0-.24-.01-.87-.01-1.7-2.78.6-3.37-1.17-3.37-1.17-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1.01.07 1.54 1.04 1.54 1.04.9 1.54 2.36 1.09 2.94.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.52 9.52 0 0112 6.8c.85.00 1.71.12 2.51.35 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85 0 1.33-.01 2.4-.01 2.73 0 .26.16.58.67.48A10.01 10.01 0 0022 12c0-5.52-4.48-10-10-10z" fill="currentColor"/></svg>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/yuvapriya-n-/" target="_blank" aria-label="LinkedIn" class="icon-link" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V24h-4V8zM8.5 8h3.84v2.2h.06c.54-1.02 1.86-2.2 3.83-2.2 4.1 0 4.86 2.7 4.86 6.21V24h-4v-7.02c0-1.67-.03-3.82-2.33-3.82-2.33 0-2.69 1.82-2.69 3.7V24h-4V8z" fill="currentColor"/></svg>
+        </a>
+
+        <!-- Email -->
+        <a href="mailto:yuvapriyanm2005@gmail.com" aria-label="Email" class="icon-link">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5L4 8V6l8 5 8-5v2z" fill="currentColor"/></svg>
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <!-- About -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="split">
+
+        <div class="center">
+          <h2>About Me</h2>
+            <p>Hi! My name is Yuvapriya. I am a passionate third-year undergraduate student of the Department of Computer Science and Engineering in SRM Easwari Engineering College enrolled (BE) programme. I'm from Chennai,Tamilnadu. I believe in the power of clean code, thoughtful design, and continuous consistent learning.</p>
+            <br>
+            <p>
+    
+I enjoy programming and love building software solutions for challenging real-world problems. I wish to do the same in my professional life. My interests include Software Development,UI/UX Designing.</p>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <section id="about" class="section">
-        <h2>About Me</h2>
-        <p>
-            Passionate engineering student focused on software development,
-            problem-solving, and creating clean web experiences.
-        </p>
-    </section>
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2> Featured Projects</h2>
+      <p class="muted">Here are some of my recent projects that showcase my skills and passion for development</p>
 
-    <section id="skills" class="section">
-        <h2>Skills</h2>
-        <div class="cards">
-            <div class="card">Java</div>
-            <div class="card">HTML</div>
-            <div class="card">CSS</div>
-            <div class="card">JavaScript</div>
-            <div class="card">SQL</div>
-            <div class="card">GitHub</div>
-        </div>
-    </section>
+      <div class="projects-grid">
+        <!-- Example Project card: LeetCode image -->
+        <article class="card">
+          <div class="card-body">
+            <h3>IMPLEMENTATION OF IOT DEVICE FOR GREEN HOUSE SYSTEM
+</h3>
+            <p class="card-sub">Implemented an IoT-based green house monitoring system that tracks soil moisture levels in real time through a mobile application. Designed a user-friendly interface to monitor multiple sensors , send alerts, and automatically control irrigation by switching the motor on/off based on moisture levels.
 
-    <section id="projects" class="section">
-        <h2>Projects</h2>
-        <div class="cards">
-            <div class="card project-card">
-                <h3>Portfolio Website</h3>
-                <p>Responsive personal portfolio website with modern UI.</p>
+</p>
+          </div>
+        </article>
+
+        <!-- Placeholder project cards: replace with your own screenshots & links -->
+        <article class="card">
+          <div class="card-body">
+            <h3>INTERACTIVE QUIZ GAME APPLICATION
+</h3>
+
+            <p class="card-sub">Developed an interactive Quiz Game application with a set of questions and a countdown timer to make the experience engaging. Designed real-time scoring and feedback to keep users informed of their progress.
+</p>
+            
+        </article>
+
+        <article class="card">
+          <div class="card-body">
+            <h3>Login and Registration System
+</h3>
+            <p class="card-sub">Designed a Login & Registration System to enable secure user authentication.Built a Task List Application in manage daily activities efficiently, featuring dynamic task updates. Both projects focused on delivering smooth workflows and responsive user experiences.
+</p>
+            
+         
+  </section>
+
+<!-- Skills -->
+<section id="skills" class="section">
+    <div class="container">
+        <h2>Skills and Technologies</h2>
+        <p>Technologies and tools I work with and learning to bring ideas to life</p>
+        <br>
+        <div class="skills-container">
+            <!-- Frontend Skills -->
+            <div class="skills-category">
+                <h3>Frontend</h3>
+                <div class="skills-grid">
+                    <div class="skill">React</div>
+                    <div class="skill">HTML/CSS</div>
+                    <div class="skill">JavaScript</div>
+                </div>
             </div>
-            <div class="card project-card">
-                <h3>Cyber Hackathon Project</h3>
-                <p>Behavior-based mobile banking authentication system.</p>
+                    <br>
+            <!-- Other Skills -->
+            <div class="skills-category">
+                <h3>Backend</h3>
+                <div class="skills-grid">
+                    <div class="skill">Python</div>
+                    <div class="skill">C</div>
+                    <div class="skill">C++</div>
+                    <div class="skill">SQL</div>
+                </div>
+                <br>
+                <div class="skills-category">
+                <h3>Tools and others</h3>
+                <div class="skills-grid">
+                    <div class="skill">Git</div>
+                    <div class="skill">Leetcode</div>
+                    <div class="skill">Figma</div>
+                    <div class="skill">Canva</div>
+                </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <section id="contact" class="section">
-        <h2>Contact</h2>
-        <p>Email: yuvapriya@example.com</p>
-    </section>
+  <!-- LeetCode Section -->
+<section id="leetcode" class="section">
+    <div class="container">
+        <h2>LeetCode Contributions</h2>
+        <p class="muted">My problem-solving journey and coding progress.</p>
+        <div class="leetcode-content"></div>
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+                <p>🏆 Activity Heatmap</p>
+                <p>Coding consistency over time</p>
+            </div>
+            <br>
+            <img src="https://i.ibb.co/0V8jbtX1/Whats-App-Image-leetcode.jpg" alt="LeetCode Profile Screenshot" class="leetcode-img" />
+        </div>
+    </div>
+</section>
+
+  <!-- Resume quick -->
+  <section id="resume" class="section">
+    <div class="container">
+      <h2>Resume</h2>
+      <p>Open my resume to learn more about my experience and qualifications </p>
+        <a href="https://1drv.ms/b/c/cd46a975d61e1bfa/EeBAc4IiZU5Po7CGYZgBuEUBZeHCmfjWwCCFjOxJCSMb-w?e=F1PiI9" target="_blank" rel="noopener">View Resume</a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <h2>Contact Me</h2>
+      <p class="muted">Have a project in mind to collab ? Feel free to reach out !</p>
+
+      <div class="contact-layout">
+        <form id="contactForm" class="contact-form" method="POST" action="https://formsubmit.co/yuvapriyanm2005@gmail.com">
+          <!-- NOTE:
+               - This uses FormSubmit.co so messages go to your email.
+               - You need to verify your email once FormSubmit sends a confirmation link to your email.
+               - If you prefer another service, replace the action URL with that service's endpoint.
+          -->
+          <input type="hidden" name="_subject" value="New message from portfolio contact form">
+          <input type="hidden" name="_template" value="box">
+          <input type="hidden" name="_captcha" value="false">
+
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" required placeholder="Your name" />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" required placeholder="you@example.com" />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" required placeholder="Write your message..."></textarea>
+          </label>
+
+          <div class="form-row">
+            <button type="submit" class="btn primary">Send Message</button>
+           
+          </div>
+
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-info">
+          <h3>Reach me</h3>
+          <br>
+         
+          <p><strong>Email:</strong> <a href="mailto:yuvapriyanm2005@gmail.com">yuvapriyanm2005@gmail.com</a></p>
+        <br>
+        <p><strong>Phone number:</strong> <span>8925792649</span></p>
+        <br>
+        <p><strong>Location:</strong> <span>Chennai,Tamilnadu,India</span></p>
+          
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Yuvapriya • Built with ❤️</div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
+
